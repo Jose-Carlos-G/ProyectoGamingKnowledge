@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="recursos/css/style.css">
+    <script type="module" src="./recursos/js/paginas/tabla.js"></script>
+</head>
+<body data-tipo="juegos">
+    <header id="headerPrincipal" class="header" aria-hidden="true"></header>
+
+    <aside id="menuDesplegable" class="desplegable">
+
+    </aside>
+    <aside id="menuFavoritos" class="desplegableFavoritos">
+
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div id="visor" class="visorImg">
+        <section id="seccionFormulario" class="formulario">
+            <h2 id="tituloForm">Agregar juego</h2>
+    
+            <form id="formularioDatos" novalidate>
+                <input type="hidden" id="id" class="inputFormulario">
+    
+                <div class="campoFormulario">
+                    <label for="titulo">Título</label>
+                    <input type="text" id="titulo" class="inputFormulario" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" class="inputFormulario" required rows="3" cols="50"></textarea>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="fechaLanzamiento">Fecha de lanzamiento</label>
+                    <input type="date" id="fechaLanzamiento" class="inputFormulario" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="urlImagen">URL de imagen</label>
+                    <input type="url" id="urlImagen" class="inputFormulario" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="urlBanner">URL de banner</label>
+                    <input type="url" id="urlBanner" class="inputFormulario" required>
+                </div>
+
+                <div class="campoFormulario">
+                    <label for="icono">Icono</label>
+                    <input type="url" id="icono" class="inputFormulario" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="capturas">Capturas (URLs separadas por comas)</label>
+                    <textarea id="capturas" class="inputFormulario" required rows="2"></textarea>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="plataforma">Plataforma</label>
+                    <input type="text" id="plataforma" class="inputFormulario" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="genero">Género</label>
+                    <input type="text" id="genero" class="inputFormulario" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="clasificacionEdad">Clasificación por edad</label>
+                    <input type="text" id="clasificacionEdad" class="inputFormulario" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="puntuacion">Puntuación</label>
+                    <input type="number" id="puntuacion" class="inputFormulario" required step="0.1" min="0" max="10">
+                </div>
+    
+                <div class="campoFormulario">
+                    <label for="idDesarrollador">ID del desarrollador</label>
+                    <input type="number" id="idDesarrollador" class="inputFormulario" min="0" required>
+                </div>
+    
+                <div class="campoFormulario">
+                    <button type="submit" id="guardar">Guardar</button>
+                    <button type="button" id="cancelar">Cancelar</button>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <section id="seccionJuegos" class="contenedorTabla">
+        <h2>Lista de juegos</h2>
+        <button id="agregar" class="botonAgregar" type="button">Agregar nuevo juego</button>
+        <table id="tablaDatos" class="tabla">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Título</th>
+                    <th>Plataforma</th>
+                    <th>Género</th>
+                    <th>Clasificación</th>
+                    <th>Puntuación</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="footerPrincipal" class="footer" aria-hidden="true"></footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="recursos/css/style.css">
+  <script type="module" src="recursos/js/paginas/catalogo.js"></script>
+</head>
+
+<body>
+  <header id="headerPrincipal" class="header" aria-hidden="true"></header>
+
+  <aside id="menuDesplegable" class="desplegable">
+
+  </aside>
+  <aside id="menuFavoritos" class="desplegableFavoritos">
+
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <section class="seccionTabs">
+    <h2 class="tituloSeccionTodos">Todos los juegos</h2>
+    <div class="contenedorTabs">
+
+      <div class="botonesTabs">
+        <button class="botonTab active" id="botonAAA" data-tab="contAAA">AAA</button>
+        <button class="botonTab" id="botonAA" data-tab="contAA">AA</button>
+        <button class="botonTab" id="botonIndie" data-tab="contIndie">Indie</button>
+        <button class="botonTab" id="botonRetro" data-tab="contRetro">Retro</button>
+      </div>
+
+      <div class="tabs">
+        <div class="contenedorTab active" id="contAAA">
+        </div>
+        <div class="contenedorTab" id="contAA">
+        </div>
+        <div class="contenedorTab" id="contIndie">
+        </div>
+        <div class="contenedorTab" id="contRetro">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footerPrincipal" class="footer" aria-hidden="true"></footer>
+</body>
+
+</html>

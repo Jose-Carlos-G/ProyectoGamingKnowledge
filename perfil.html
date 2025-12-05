@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="recursos/css/style.css" />
+  <script type="module" src="./recursos/js/paginas/perfil.js"></script>
+</head>
+
+<body>
+  <header id="headerPrincipal" class="header" aria-hidden="true"></header>
+
+  <aside id="menuDesplegable" class="desplegable"></aside>
+  <aside id="menuFavoritos" class="desplegableFavoritos"></aside>
+  
+  <div class="overlay" id="overlay"></div>
+
+  <div class="contenedorPerfil">
+
+    <div class="datosPerfil">
+      <div class="perfilHeader">
+        <img id="avatar" src="">
+        <div>
+          <h2 id="nombreDato"></h2>
+          <p id="emailDato"></p>
+        </div>
+      </div>
+    
+      <div id="vistaDatos" class="fade">
+        <div class="datos">
+          <p><strong>Bio:</strong> <span id="bioDato"></span></p>
+          <p><strong>Fecha de creación:</strong> <span id="fechaCreacionDato"></span></p>
+          <p><strong>Última actualización:</strong> <span id="fechaActualizacionDato"></span></p>
+        </div>
+        <div class="botones">
+          <button class="botonModificar" id="modificar">Modificar</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="visor" class="visorImg">
+      <section id="seccionFormulario" class="formulario">
+        <h2 id="tituloForm">Editar usuario</h2>
+
+        <form id="formularioDatos" novalidate>
+          <input type="hidden" id="id" class="inputFormulario">
+
+          <div class="campoFormulario">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" class="inputFormulario" required>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" class="inputFormulario" required>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="clave">Clave</label>
+            <input type="password" id="clave" class="inputFormulario" required>
+          </div>
+
+          <div class="campoFormulario">
+            <input type="text" id="tipo" class="inputFormulario" readonly>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="urlAvatar">URL del avatar</label>
+            <input type="url" id="urlAvatar" class="inputFormulario">
+          </div>
+
+          <div class="campoFormulario">
+            <label for="bio">Biografía</label>
+            <textarea id="bio" class="inputFormulario" rows="3" cols="50"></textarea>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="fechaCreacion">Fecha de creacion</label>
+            <input type="date" id="fechaCreacion" class="inputFormulario" readonly>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="fechaCreacion">Fecha de actualización</label>
+            <input type="date" id="fechaActualizacion" class="inputFormulario" readonly>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="favoritos">Favoritos</label>
+            <input type="text" id="favoritos" class="inputFormulario" readonly>
+          </div>
+
+          <div class="campoFormulario">
+            <button type="submit" id="guardar">Guardar</button>
+            <button type="button" id="cancelar">Cancelar</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div class="contenedorTabsR">
+      <div class="botonesTabsR">
+        <button class="botonTabR" id="botonTodas">Mis reviews</button>
+        <button class="botonTabR" id="botonSemana">Última semana</button>
+        <button class="botonTabR" id="botonMes">Último mes</button>
+      </div>
+      <div class="tabsR">
+        <div class="contenidoReviews">
+          <div class="contenedorTabR" id="todasReviews"></div>
+          <div class="contenedorTabR" id="mesReviews"></div>
+          <div class="contenedorTabR" id="semanaReviews"></div>
+        </div>
+        
+        <div class="botonesCarruselV">
+          <button id="botonInicio" class="botonCarrusel">⏫</button>
+          <button id="botonAnterior" class="botonCarrusel">▲</button>
+          <button id="botonSiguiente" class="botonCarrusel">▼</button>
+          <button id="botonFin" class="botonCarrusel">⏬</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="footerPrincipal" class="footer" aria-hidden="true"></footer>
+</body>
+
+</html>

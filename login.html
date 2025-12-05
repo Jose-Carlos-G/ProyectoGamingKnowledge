@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="recursos/css/style.css">
+    <script type="module" src="recursos/js/paginas/login.js"></script>
+</head>
+
+<body>
+    <header id="headerPrincipal" class="header" aria-hidden="true"></header>
+
+    <aside id="menuDesplegable" class="desplegable">
+
+    </aside>
+    <aside id="menuFavoritos" class="desplegableFavoritos">
+
+    </aside>
+    <div class="overlay" id="overlay"></div>
+    
+    <div id="popupSesionExpiradaOverlay" class="popupOverlay oculto">
+        <div class="popupSesionExpirada">
+            <h2>Sesión expirada</h2>
+            <p>Tu sesión ha expirado. Por favor, inicia sesión de nuevo.</p>
+            <button id="cerrarSesionExpirada">Entendido</button>
+        </div>
+    </div>
+
+    <div class="contenedorGeneral">
+        <div class="contenedorLogin">
+            <h1>Iniciar Sesión</h1>
+
+            <form action="#" method="POST" id="fLogin" class="formularioLogin">
+                <input type="text" id="emailL" name="email" placeholder="Email / Usuario" required />
+
+                <input type="password" id="password" name="password" placeholder="********" required />
+
+                <button type="submit">Entrar</button>
+
+                <div class="linksFormularioLogin">
+                    <a href="#">¿Olvidaste tu contraseña?</a>
+                    <a href="#" id="BRegistro">¿No tienes cuenta? Regístrate</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="visor" class="visorImg">
+      <section id="seccionFormulario" class="formulario">
+        <h2 id="tituloForm">Registro</h2>
+
+        <form id="formularioDatos" novalidate>
+          <input type="hidden" id="id" class="inputFormulario">
+
+          <div class="campoFormulario">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" class="inputFormulario" required>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" class="inputFormulario" required>
+          </div>
+
+          <div class="campoFormulario">
+            <label for="clave">Clave</label>
+            <input type="password" id="clave" class="inputFormulario" required>
+          </div>
+
+          <div class="campoFormulario">
+            <input type="text" id="tipo" class="inputFormulario" hidden value="usuario"> 
+          </div>
+
+          <div class="campoFormulario">
+            <label for="urlAvatar">URL del avatar</label>
+            <input type="url" id="urlAvatar" class="inputFormulario">
+          </div>
+
+          <div class="campoFormulario">
+            <label for="bio">Biografía</label>
+            <textarea id="bio" class="inputFormulario" rows="3" cols="50"></textarea>
+          </div>
+
+          <div class="campoFormulario">
+            <input type="date" id="fechaCreacion" class="inputFormulario" hidden>
+          </div>
+
+          <div class="campoFormulario">
+            <input type="date" id="fechaActualizacion" class="inputFormulario" hidden>
+          </div>
+
+          <div class="campoFormulario">
+            <input type="text" id="favoritos" class="inputFormulario" hidden>
+          </div>
+
+          <div class="campoFormulario">
+            <button type="submit" id="guardar">Registrarse</button>
+            <button type="button" id="cancelar">Cancelar</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <footer id="footerPrincipal" class="footer"></footer>
+</body>
+
+</html>

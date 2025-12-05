@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aviso Legal y Sobre el Proyecto | GameVault</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --color-bg: #0e1116;
+        --color-card: #1a1f29;
+        --color-primary: #3b82f6;
+        --color-secondary: #9ca3af;
+        --color-text: #e5e7eb;
+        --radius: 12px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: var(--color-bg);
+        color: var(--color-text);
+        line-height: 1.7;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      header {
+        background-color: var(--color-card);
+        padding: 2rem 1rem;
+        text-align: center;
+        border-bottom: 2px solid var(--color-primary);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      header h1 {
+        color: var(--color-primary);
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      header p {
+        color: var(--color-secondary);
+        font-size: 1rem;
+      }
+
+      main {
+        flex: 1;
+        max-width: 1000px;
+        margin: 2rem auto;
+        padding: 1rem 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      section {
+        background-color: var(--color-card);
+        border-radius: var(--radius);
+        padding: 1.8rem;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      section:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 0 25px rgba(59, 130, 246, 0.3);
+      }
+
+      h2 {
+        color: var(--color-primary);
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      h2 i {
+        font-size: 1.4rem;
+        color: var(--color-primary);
+      }
+
+      p {
+        margin-bottom: 1rem;
+        color: var(--color-text);
+      }
+
+      footer {
+        background-color: var(--color-card);
+        text-align: center;
+        padding: 1.2rem;
+        font-size: 0.9rem;
+        color: var(--color-secondary);
+        border-top: 1px solid var(--color-secondary);
+      }
+
+      footer a {
+        color: var(--color-primary);
+        text-decoration: none;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          padding: 1rem;
+        }
+        h2 {
+          font-size: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>
+        <i class="fa-solid fa-scale-balanced"></i> Aviso legal y sobre el
+        proyecto
+      </h1>
+      <p>
+        Información legal, derechos de autor y finalidad del proyecto
+        GamingKnowledge
+      </p>
+    </header>
+
+    <main>
+      <section id="proposito">
+        <h2>
+          <i class="fa-solid fa-book-open"></i> Propósito del proyecto
+          GamingKnowledge
+        </h2>
+        <p>
+          Este sitio web ha sido desarrollado como parte de un Trabajo Fin de
+          Grado (TFG) en el ámbito del Desarrollo de Aplicaciones Web. Su
+          finalidad es demostrar competencias técnicas y conceptuales en diseño
+          y desarrollo web, sin ningún fin comercial, publicitario ni lucrativo.
+        </p>
+      </section>
+
+      <section id="material">
+        <h2>
+          <i class="fa-solid fa-photo-film"></i> Uso de material gráfico y
+          audiovisual
+        </h2>
+        <p>
+          Las imágenes, logotipos, vídeos y demás elementos gráficos mostrados
+          en esta plataforma pertenecen a sus respectivos autores, estudios o
+          editoras. Todo el material se utiliza exclusivamente con fines
+          informativos, educativos y demostrativos, en el contexto académico del
+          Trabajo Fin de Grado.
+        </p>
+        <p>
+          No se alojan, distribuyen ni comercializan copias de videojuegos, ni
+          se ofrece acceso a contenido protegido. En los casos en que se muestre
+          material promocional (como carátulas, capturas o tráilers), este
+          proviene de fuentes oficiales o públicas y se cita al titular
+          correspondiente.
+        </p>
+      </section>
+
+      <section id="derechos">
+        <h2>
+          <i class="fa-solid fa-copyright"></i> Derechos de propiedad
+          intelectual
+        </h2>
+        <p>
+          Los derechos de propiedad intelectual e industrial sobre el contenido
+          original de este proyecto (código fuente, diseño, estructura y
+          componentes propios) pertenecen a su autor, salvo cuando se indique lo
+          contrario. El material de terceros es propiedad de sus respectivos
+          dueños y se incluye bajo las condiciones de uso legítimo y cita
+          informativa previstas por la legislación vigente.
+        </p>
+      </section>
+
+      <section id="comercial">
+        <h2><i class="fa-solid fa-ban"></i> Ausencia de uso comercial</h2>
+        <p>
+          Este proyecto no obtiene ingresos de ningún tipo, no incluye
+          publicidad ni funcionalidades de pago, y no persigue beneficio
+          económico. El acceso a los contenidos es gratuito y se ofrece
+          únicamente con fines demostrativos y académicos.
+        </p>
+      </section>
+
+      <section id="contacto">
+        <h2><i class="fa-solid fa-envelope"></i> Contacto</h2>
+        <p>
+          Para cualquier aclaración o solicitud de retirada de material
+          protegido, puede contactarse con el autor del proyecto a través del
+          correo electrónico indicado en la memoria del Trabajo Fin de Grado.
+        </p>
+      </section>
+
+      <section id="version-tfg">
+        <h2>
+          <i class="fa-solid fa-scroll"></i> Versión para la memoria del Trabajo
+          Fin de Grado
+        </h2>
+        <p>
+          En el desarrollo de este proyecto se han empleado imágenes y material
+          audiovisual de carácter promocional pertenecientes a diversos estudios
+          y compañías desarrolladoras de videojuegos. Dichos materiales se han
+          utilizado con fines exclusivamente académicos y no comerciales,
+          conforme a lo establecido en el artículo 32 de la Ley de Propiedad
+          Intelectual (España), relativo a la cita y reseña con finalidad
+          educativa o informativa.
+        </p>
+        <p>
+          El código fuente, la estructura del sitio y los recursos propios
+          creados para este Trabajo Fin de Grado son de autoría original, salvo
+          indicación contraria. Se respetan en todo momento los derechos de
+          autor de terceros, citando las fuentes y titulares correspondientes
+          cuando procede.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <i class="fa-regular fa-copyright"></i> 2025 GamingKnowledge — Proyecto
+      académico sin fines comerciales.<br />
+      <i class="fa-solid fa-circle-info"></i> Las imágenes, logotipos y vídeos
+      pertenecen a sus respectivos propietarios y se utilizan únicamente con
+      fines informativos y educativos.
+    </footer>
+  </body>
+</html>

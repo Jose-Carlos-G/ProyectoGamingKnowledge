@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="recursos/css/style.css">
+    <script type="module" src="recursos/js/paginas/detalleDesarrollador.js"></script>
+</head>
+<body>
+    <header id="headerPrincipal" class="header" aria-hidden="true"></header>
+
+    <aside id="menuDesplegable" class="desplegable">
+
+    </aside>
+    <aside id="menuFavoritos" class="desplegableFavoritos">
+
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div id="visor" class="visorImg">
+        <span id="cerrar" class="cerrar">&times;</span>
+        <img class="imagenAmpliada" id="imagenGrande" src="">
+    </div>
+
+    <div class="contenedorPrincipal">
+        <div class="contenedorBanner">
+            <section class="banner">
+                <div class="contenedorImgBanner">
+                    <img id="bannerImg" class="imgBanner" src="">
+                </div>
+            </section>
+        </div>
+
+        <main id="mainDetalle" class="contenedorDetalle">
+
+            <div id="filaPrincipal" class="contenedorDetalleNv2">
+                <div id="detalleIzq" class="contenedorIzqDetalle">
+                    <div id="figureCaratula" class="contenedorCaratula">
+                        <img id="imgDetalle" class="imagenDetalleD" src="">
+                    </div>
+
+                    <section id="descripcion" class="contenedorDescDetalle">
+                        <p id="descripcionDetalle"></p>
+                     </section>
+                 </div>
+
+                <aside id="detalleDer" class="contenedorDerDetalle">
+                    <h2 id="nombreDet" class="tituloDetalle"></h2>
+                    <ul id="caracteristicas" class="caracteristicasDetalle">
+                        <li><strong>Fecha de fundación:</strong> <span id="fechaFundacion"></span></li>
+                        <li><strong>País:</strong> <span id="campoPais"></span></li>
+                        <li><strong>Web Oficial:</strong> <a id="campoWeb" href=""></a></li>
+                    </ul>
+
+                    <div id="acciones" class="accionesDetalle">
+                        <button id="favorito" type="botonFavoritoD" class="botonFavoritoD">Añadir a favoritos</button>
+                    </div>
+                </aside>
+            </div>
+
+            <section id="capturas" class="contenedorCapturas">
+                <h2>Juegos desarrollados:</h2>
+                <div class="carruselInteriorH2" id="cuerpoCarrusel">
+                    <div class="contenedorCarruselDet" id="contenidoCarrusel">
+
+                    </div>
+                    <div class="botonesCarrusel">
+                        <button id="botonInicio" class="botonCarrusel">‹‹</button>
+                        <button id="botonAnterior" class="botonCarrusel">‹</button>
+                        <button id="botonSiguiente" class="botonCarrusel">›</button>
+                        <button id="botonFin" class="botonCarrusel">››</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <footer id="footerPrincipal" class="footer" aria-hidden="true"></footer>
+</body>
+</html>
+

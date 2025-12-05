@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="recursos/css/style.css">
+    <script type="module" src="./recursos/js/paginas/tabla.js"></script>
+</head>
+<body data-tipo="desarrolladores">
+    <header id="headerPrincipal" class="header" aria-hidden="true"></header>
+
+    <aside id="menuDesplegable" class="desplegable"></aside>
+    <aside id="menuFavoritos" class="desplegableFavoritos">
+
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div id="visor" class="visorImg">
+        <section id="seccionFormulario" class="formulario">
+            <h2 id="tituloForm">Agregar desarrollador</h2>
+
+            <form id="formularioDatos" novalidate>
+                <input type="hidden" id="id" class="inputFormulario">
+
+                <div class="campoFormulario">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" class="inputFormulario" required>
+                </div>
+
+                <div class="campoFormulario">
+                    <label for="pais">País</label>
+                    <input type="text" id="pais" class="inputFormulario" required>
+                </div>
+
+                <div class="campoFormulario">
+                    <label for="fechaFundacion">Fecha de fundación</label>
+                    <input type="date" id="fechaFundacion" class="inputFormulario" required>
+                </div>
+
+                <div class="campoFormulario">
+                    <label for="urlWeb">Sitio web</label>
+                    <input type="url" id="urlWeb" class="inputFormulario" required>
+                </div>
+
+                <div class="campoFormulario">
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" class="inputFormulario" required rows="3" cols="50"></textarea>
+                </div>
+
+                <div class="campoFormulario">
+                    <label for="logoUrl">URL del logo</label>
+                    <input type="url" id="logoUrl" class="inputFormulario" required>
+                </div>
+
+                <div class="campoFormulario">
+                    <label for="urlBanner">URL del logo</label>
+                    <input type="url" id="urlBanner" class="inputFormulario" required>
+                </div>
+
+                <div class="campoFormulario">
+                    <button type="submit" id="guardar">Guardar</button>
+                    <button type="button" id="cancelar">Cancelar</button>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <section id="seccionDesarrolladores" class="contenedorTabla">
+        <h2>Lista de desarrolladores</h2>
+        <button id="agregar" class="botonAgregar" type="button">Agregar nuevo desarrollador</button>
+        <table id="tablaDatos" class="tabla">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>País</th>
+                    <th>Fecha de fundación</th>
+                    <th>Sitio web</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="footerPrincipal" class="footer" aria-hidden="true"></footer>
+</body>
+</html>
